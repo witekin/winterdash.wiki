@@ -36,7 +36,7 @@
 
 ---
 
-<table>
+<table align="center">
 <tr>
 <th align="center">🔌&nbsp; I have a WinterDash</th>
 <th align="center">🛠️&nbsp; I want to build or flash one</th>
@@ -64,7 +64,3 @@
 </td>
 </tr>
 </table>
-
----
-
-<p align="center"><sub><a href="Home-Assistant">Home Assistant</a> &nbsp;·&nbsp; <a href="Supported-chargers-and-boards">Supported chargers &amp; boards</a> &nbsp;·&nbsp; <a href="Safety-and-disclaimers">Safety &amp; disclaimers</a></sub></p>

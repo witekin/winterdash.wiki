@@ -19,7 +19,7 @@ Getting your own WinterDash going is three steps:
 
 1. **Buy a board** — roughly **€15–20** for the TTGO (with a screen) or **€7–10** for a screenless ESP32.
    *(Ballpark, on the higher side with typical shipping/customs — often cheaper if you shop around.)*
-2. **Flash it** — one USB cable. A one-click browser installer is coming; a manual flow works today. See
+2. **Flash it** — one USB cable, in your browser: a one-click installer or a manual flow. See
    [Install & update](Install-and-update#flash-the-board).
 3. **Pair your charger** once — enter its Instant Readout key. See
    [Connecting your charger](Connecting-your-charger).
@@ -81,5 +81,3 @@ are on the **[About page](What-is-WinterDash)**.
 ---
 
 Next: **[Install & update](Install-and-update)** to flash one.
-
-*WinterDash is a hobby project and is not affiliated with Victron Energy.*

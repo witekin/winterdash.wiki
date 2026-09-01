@@ -65,5 +65,4 @@ encryption turned on, Home Assistant would then prompt for that key.)*
 
 ---
 
-*Home Assistant is a trademark of the Open Home Foundation; WinterDash is not affiliated with it. WinterDash is a
-hobby project and is not affiliated with Victron Energy.*
+*Home Assistant is a trademark of the Open Home Foundation; WinterDash is not affiliated with it.*

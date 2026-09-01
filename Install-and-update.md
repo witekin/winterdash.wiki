@@ -6,8 +6,8 @@ This page covers getting WinterDash **onto a board** and **connected to your WiF
 - **Handed a device that's already flashed?** (it shows a setup screen, or a `WinterDashAP` WiFi network) → skip to
   **[First-time setup](Install-and-update#first-time-setup)**.
 
-> Downloads (and the one-click web installer, once it's out) live on the
-> **[Releases page](https://github.com/witekin/winterdash/releases)** — linked here after the first public release.
+> Ready-made builds live on the **[Releases page](https://github.com/witekin/winterdash/releases)**; the one-click
+> browser installer is under **[Flash the board](Install-and-update#flash-the-board)** below.
 
 ## Flash the board
 
@@ -35,8 +35,6 @@ Our own installer picks the firmware and flashes it for you — nothing to insta
 <p align="center">
   <a href="https://witekin.github.io/winterdash/flash/"><img src="https://img.shields.io/badge/%E2%96%B6%20Open%20the%20WinterDash%20installer-38bdf8?style=for-the-badge&labelColor=0e0f13" alt="Open the WinterDash installer"></a>
 </p>
-
-> 🚧 The installer page goes live with the **first public release**. Until then, use method **B** below.
 
 1. **Open the installer** (button above) and choose your board.
 2. Click **Connect** and pick the board's port in the browser prompt.
@@ -77,7 +75,7 @@ device that's asking to be set up.
 2. **Join that network** from your phone, and tell it your home WiFi.
 
    <p align="center">
-     <img src="images/setup-wifi.png" alt="WinterDash Wi-Fi setup form open on a phone" width="240">
+     <img src="images/setup-wifi.png" alt="WinterDash WiFi setup form open on a phone" width="240">
    </p>
    <p align="center"><sub>Once you join <b>WinterDashAP</b>, this form opens on your phone (or scan the QR): pick your home WiFi and enter its password.</sub></p>
 
@@ -110,7 +108,3 @@ Unplugging is always safe — it keeps your WiFi and settings.
 Already run Home Assistant? Once WinterDash is on your WiFi it shows up there automatically — see
 **[Home Assistant](Home-Assistant)** for what it exposes. If you don't use Home Assistant, ignore this — nothing
 needs it.
-
----
-
-*WinterDash is a hobby project and is not affiliated with Victron Energy.*

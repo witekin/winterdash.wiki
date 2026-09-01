@@ -20,13 +20,13 @@
 - **Electrical common sense.** Chargers and batteries can be dangerous. Follow your charger's and battery's own
   instructions — WinterDash changes none of that.
 - **Your data stays yours.** WinterDash runs on your own device, on your own network. The charger's Bluetooth code
-  and your Wi-Fi password are stored **only on the device** — no cloud, no account, no telemetry. Home Assistant, if
+  and your WiFi password are stored **only on the device** — no cloud, no account, no telemetry. Home Assistant, if
   you use it, talks to the device directly on your own network.
-- **Selling it or passing it on? Factory-reset first.** So it can reconnect on its own, the device keeps your Wi-Fi
+- **Selling it or passing it on? Factory-reset first.** So it can reconnect on its own, the device keeps your WiFi
   password and the charger's Bluetooth code in its flash memory. They never appear on screen, but someone holding the
   device with the right tools could read them out. Before you give it away, run a **Factory reset** — on a board with
   a screen: *System → Factory reset*; on any board: the web dashboard's *System → Factory Reset* (hold to confirm).
-  That erases your Wi-Fi and pairing. *(The quick "Reset Wi-Fi" only clears Wi-Fi — the charger code stays — so use
+  That erases your WiFi and pairing. *(The quick "Reset WiFi" only clears WiFi — the charger code stays — so use
   Factory reset to wipe everything.)*
 - **Free software & credits.** WinterDash is free software under the **[GNU GPL v3](https://github.com/witekin/winterdash/blob/main/LICENSE)**.
   It's built on excellent open-source work (ESPHome, LVGL, and more) — see **[CREDITS](https://github.com/witekin/winterdash/blob/main/CREDITS.md)**.

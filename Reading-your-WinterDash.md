@@ -98,8 +98,3 @@ On the same WiFi, open these in a browser using your device's own name (yours ha
 | `uptime` *(on the live page)* | Seconds since it last started | keeps counting up |
 
 </details>
-
----
-
-*WinterDash is a hobby project for keeping track of Victron Blue Smart chargers over the winter. It is not a
-Victron product and is not affiliated with Victron Energy.*

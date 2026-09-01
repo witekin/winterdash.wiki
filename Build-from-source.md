@@ -32,7 +32,7 @@ From here, always call ESPHome through that interpreter (`.venv/Scripts/python -
 
 ## 2. Your secrets file
 
-Copy the template and set your own OTA password (Wi-Fi is entered on the device later, so it stays blank):
+Copy the template and set your own OTA password (WiFi is entered on the device later, so it stays blank):
 
 ```bash
 cp esphome/secrets.yaml.example esphome/secrets.yaml
@@ -68,11 +68,11 @@ Plug the board in and run, for example:
 ```
 
 ESPHome compiles, asks which serial port to use, and flashes over the cable. When it's done, the board boots into
-Wi-Fi onboarding — continue with **[First-time setup](Install-and-update#first-time-setup)**.
+WiFi onboarding — continue with **[First-time setup](Install-and-update#first-time-setup)**.
 
 ## 5. Updates later (no cable)
 
-Once the board is on your Wi-Fi, flash over the air by pointing at its address (shown on the device's Network screen):
+Once the board is on your WiFi, flash over the air by pointing at its address (shown on the device's Network screen):
 
 ```bash
 .venv/Scripts/python -m esphome run esphome/esp32-tdisplay-16mb.yaml --device winterdash-<mac>.local

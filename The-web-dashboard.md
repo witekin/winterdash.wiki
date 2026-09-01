@@ -245,7 +245,3 @@ Device health and maintenance: free memory, and **Reboot**, **Reset WiFi & setup
 a hold-to-confirm button so nothing happens by accident.
 
 <p align="center"><img src="images/demo-system.png" alt="System and maintenance" width="300"></p>
-
----
-
-*WinterDash is a hobby project and is not affiliated with Victron Energy.*
