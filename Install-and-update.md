@@ -72,7 +72,8 @@ device that's asking to be set up.
    </p>
    <p align="center"><sub>A board with a screen shows the <b>WinterDashAP</b> network and a QR code to scan.</sub></p>
 
-2. **Join that network** from your phone, and tell it your home WiFi.
+2. **Join that network** from your phone, and tell it your home WiFi. *(Your phone may warn that WinterDashAP has no
+   internet or looks insecure — that's expected for a setup network; stay connected to it.)*
 
    <p align="center">
      <img src="images/setup-wifi.png" alt="WinterDash WiFi setup form open on a phone" width="240">
