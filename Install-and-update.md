@@ -85,26 +85,29 @@ device that's asking to be set up.
 
 ## Updating later
 
-New versions appear on the **[Releases page](https://github.com/witekin/winterdash/releases)**. Your charger
-pairing and other settings are stored on the device and **survive an update**. How you update depends on whether
-you're comfortable with a terminal.
+New versions appear on the **[Releases page](https://github.com/witekin/winterdash/releases)**. Updates use the
+small **`…​.ota.bin`** file for your board — the over-the-air image, **not** the big `.factory.bin`. Your charger
+pairing is kept through an update.
 
-**Over the air, keeping everything.** No cable, no re-setup — the device stays on your WiFi:
+**In your browser, no tools (easiest).** Download your board's **`…​.ota.bin`** from the release. Put the device
+back into setup mode so its **WinterDashAP** page is reachable:
 
-- **With the ESPHome tools** (if you built from source): run `esphome run …` over your network. It asks for the
-  device's **OTA password** — official builds use the documented default **`winterdash-ota`**; a firmware you
-  built yourself uses the `ota:` password from your `secrets.yaml`.
-- **Just the file:** every release also ships a small **`…​.ota.bin`** for each board — the over-the-air image,
-  **not** the big `.factory.bin`. Upload it straight to the running device at
-  **`http://winterdash-xxxxxx.local/update`** (use the device's own name; any file-upload tool, e.g. `curl -F
-  "file=@<board>.ota.bin" http://winterdash-xxxxxx.local/update`). This keeps all your settings.
+- boards **with a screen**: **System → Reset WiFi**;
+- **screenless** boards: hold **BOOT** for about 5 seconds.
 
-**No terminal? Re-flash with the [browser installer](Install-and-update#flash-the-board).** Always works
-(about a minute); you'll just run through [First-time setup](Install-and-update#first-time-setup) again
-afterwards. Use this if an over-the-air update won't take.
+Join **WinterDashAP**, open **`http://192.168.4.1`**, expand **Advanced → "Update firmware from a .bin file"**,
+pick the `.ota.bin`, and **Update firmware** — no password needed. It keeps your charger pairing; you'll just
+re-enter your home WiFi afterwards (that reset is only how you reopen the setup page).
 
-> ℹ️ The **`.ota.bin`** upload route is **newly enabled** — please verify it on your own board before relying on
-> it. The browser installer above is the always-works fallback.
+**From a terminal, keeping everything (no reset).** Upload the same `.ota.bin` straight to the running device —
+it stays on your WiFi:
+
+- **`esphome run …`** (if you built from source) — asks for the **OTA password**: official builds use
+  **`winterdash-ota`**, a self-built one uses your `secrets.yaml` `ota:` password; **or**
+- **`curl -F "file=@<board>.ota.bin" http://winterdash-xxxxxx.local/update`** (use the device's own name).
+
+**Something wrong?** Re-flash with the [browser installer](Install-and-update#flash-the-board) — always works
+(about a minute); you'll just run through [First-time setup](Install-and-update#first-time-setup) again.
 
 ## Resetting it
 
