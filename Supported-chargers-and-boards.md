@@ -47,7 +47,7 @@ WinterDash runs on a few inexpensive ESP32 boards. Pick based on whether you wan
 
 | Board | What you get | Status |
 |---|---|---|
-| **LilyGO TTGO T-Display** — ESP32, 1.14" colour screen, 2 buttons, **16 MB** flash | An on-device **screen**: read the charger without reaching for a phone. | **Shipping** — the main, fully-tested board. |
+| **LilyGO TTGO T-Display** — ESP32, 1.14" colour screen, 2 buttons, **16 MB** flash | An on-device **screen**: read the charger without reaching for a phone. | **Recommended** — the main, fully-tested board. |
 | **LilyGO TTGO T-Display (4 MB)** — the same board with less flash | Same screen and features as the 16 MB — just less room for saved banner images (**1 custom banner** instead of 10). | **Build-validated** — compiles and fits; not yet flash-tested on a 4 MB unit. |
 | **A screenless ESP32 dev board** — ESP32-WROOM-32, **4 MB** flash | A **status light** + the web page (and Home Assistant). The cheapest option. | **Proven** — fully working, no screen. |
 | **CYD (ESP32-2432S028R)** — 2.8" touch screen, **4 MB** flash | A richer **touch** screen. | **Coming soon** — not ready yet. |

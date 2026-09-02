@@ -21,7 +21,7 @@ Two ways, both in your **browser** (**Chrome** or **Edge**, desktop only):
 
 > **First, the USB driver (both methods need it).** Plug the board in with a **data** cable (not charge-only). If no
 > serial port shows up, install your board's driver, then replug:
-> [**CP210x**](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers) (Silicon&nbsp;Labs — most TTGO /
+> [**CP210x**](https://www.silabs.com/developer-tools/usb-to-uart-bridge-vcp-drivers) (Silicon&nbsp;Labs — most TTGO /
 > CP2102 boards) or [**CH340 / CH341**](https://www.wch-ic.com/downloads/CH341SER_EXE.html) (many generic ESP32 boards).
 
 ### A) One-click installer (recommended)
@@ -83,18 +83,28 @@ device that's asking to be set up.
    `http://winterdash-a1b2c3.local/`.
 4. **Pair it with your charger** — see [Connecting your charger](Connecting-your-charger).
 
-## Updating later (no cable)
+## Updating later
 
-Once it's on your WiFi, updates happen **over the air** — you don't need to plug it in again. New versions appear
-on the [Releases page](https://github.com/witekin/winterdash/releases).
+New versions appear on the **[Releases page](https://github.com/witekin/winterdash/releases)**. Your charger
+pairing and other settings are stored on the device and **survive an update**. How you update depends on whether
+you're comfortable with a terminal.
 
-**Updates ask for the device's update password.** Official builds use a documented default (shown on the
-[Releases page](https://github.com/witekin/winterdash/releases)); if you built the firmware yourself, it's the
-`ota:` password from your `secrets.yaml`.
+**Over the air, keeping everything.** No cable, no re-setup — the device stays on your WiFi:
 
-> There's also an **AP-mode update** — updating through the device's own `WinterDashAP` setup network without
-> joining your home WiFi — but that path isn't fully tested yet, so the over-the-air route above is the
-> recommended one.
+- **With the ESPHome tools** (if you built from source): run `esphome run …` over your network. It asks for the
+  device's **OTA password** — official builds use the documented default **`winterdash-ota`**; a firmware you
+  built yourself uses the `ota:` password from your `secrets.yaml`.
+- **Just the file:** every release also ships a small **`…​.ota.bin`** for each board — the over-the-air image,
+  **not** the big `.factory.bin`. Upload it straight to the running device at
+  **`http://winterdash-xxxxxx.local/update`** (use the device's own name; any file-upload tool, e.g. `curl -F
+  "file=@<board>.ota.bin" http://winterdash-xxxxxx.local/update`). This keeps all your settings.
+
+**No terminal? Re-flash with the [browser installer](Install-and-update#flash-the-board).** Always works
+(about a minute); you'll just run through [First-time setup](Install-and-update#first-time-setup) again
+afterwards. Use this if an over-the-air update won't take.
+
+> ℹ️ The **`.ota.bin`** upload route is **newly enabled** — please verify it on your own board before relying on
+> it. The browser installer above is the always-works fallback.
 
 ## Resetting it
 

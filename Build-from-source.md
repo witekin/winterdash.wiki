@@ -11,7 +11,7 @@ a set of shared packages and bakes the web pages into the firmware.
 - A computer with **Python 3.11+** and **git**.
 - The source: `git clone https://github.com/witekin/winterdash.git`
 - A **data** USB cable (not charge-only) and, on Windows, the board's USB driver
-  ([CP210x](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers) or
+  ([CP210x](https://www.silabs.com/developer-tools/usb-to-uart-bridge-vcp-drivers) or
   [CH340](https://www.wch-ic.com/downloads/CH341SER_EXE.html)) — same as the [manual flashing](Install-and-update) step.
 
 ## 1. Set up the pinned toolchain

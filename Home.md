@@ -21,21 +21,6 @@
 
 ---
 
-<p align="center">
-  <img src="images/demo-hero.gif" alt="WinterDash dashboard in demo mode — a live charge cycle with the voltage climbing" width="620">
-</p>
-<p align="center"><sub><b>Watch a full charge, live</b> — this is <b>demo mode</b>. The same view opens as a web page on your phone, or on the little screen on the device.</sub></p>
-
----
-
-## What you get
-
-| 👀 Glance and go | 🧪 Try it with no charger | 🎨 Make it yours |
-|:---|:---|:---|
-| Voltage and charge stage in plain words — charging, charged, or idle. No app to dig through. | Demo mode plays a realistic charge cycle, so you see it all working before you pair anything. | Put your own car, motorcycle, or boat on the screen with the built-in **[image converter](The-web-dashboard#make-your-own-banner-image)**. |
-
----
-
 <table align="center">
 <tr>
 <th align="center">🔌&nbsp; I have a WinterDash</th>
@@ -64,3 +49,18 @@
 </td>
 </tr>
 </table>
+
+---
+
+<p align="center">
+  <img src="images/demo-hero.gif" alt="WinterDash dashboard in demo mode — a live charge cycle with the voltage climbing" width="620">
+</p>
+<p align="center"><sub><b>Watch a full charge, live</b> — this is <b>demo mode</b>. The same view opens as a web page on your phone, or on the little screen on the device.</sub></p>
+
+---
+
+## What you get
+
+| 👀 Glance and go | 🧪 Try it with no charger | 🎨 Make it yours |
+|:---|:---|:---|
+| Voltage and charge stage in plain words — charging, charged, or idle. No app to dig through. | Demo mode plays a realistic charge cycle, so you see it all working before you pair anything. | Put your own car, motorcycle, or boat on the screen with the built-in **[image converter](The-web-dashboard#make-your-own-banner-image)**. |
