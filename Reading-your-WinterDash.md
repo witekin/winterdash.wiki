@@ -1,12 +1,33 @@
+<p align="center"><b>What the screen, light, and web page are telling you — in plain words.</b></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Unplugging%20is%20safe-2f855a?style=flat" alt="Unplugging is safe">
+  <img src="https://img.shields.io/badge/Plain%20status%20words-0b3d59?style=flat" alt="Plain status words">
+  <img src="https://img.shields.io/badge/Looks%20after%20itself-0b3d59?style=flat" alt="Looks after itself">
+</p>
+
+---
+
 > **Good to know up front:** unplugging your WinterDash is always safe — it remembers your WiFi and settings, so
 > you can pull the plug any time without losing anything.
 
+<details><summary>📖 On this page</summary>
+
+- [The web page](#the-web-page)
+- [Is my battery OK?](#is-my-battery-ok)
+- [If your device has a screen](#if-your-device-has-a-screen)
+- [If your device has no screen](#if-your-device-has-no-screen-just-a-small-status-light)
+- [In short: it looks after itself](#in-short-it-looks-after-itself)
+- [What it can and can't show](#what-it-can--and-cant--show)
+
+</details>
+
 ## The web page
 
-Every WinterDash has its **own web page** — open a browser on the same WiFi and type its name (like
-`http://winterdash-a1b2c3.local/`). You get a full live view plus all the settings on a bigger display; on a
-screenless device it's the main way to see your charger. You can even put your **own car, motorcycle, or boat** on
-the banner with the built-in converter. Full tour: **[the web dashboard](The-web-dashboard)**.
+Every WinterDash has its **own web page** — open a browser on the **same WiFi** and type its name (like
+`http://winterdash-a1b2c3.local/`) for the full live view and all the settings; on a screenless device it's the
+main way to see your charger. Full tour: **[the web dashboard](The-web-dashboard)** · put your own vehicle on it
+with **[custom banners](Custom-banners)**.
 
 <p align="center"><img src="images/demo-web-dashboard.png" alt="WinterDash web dashboard, demo mode" width="280"></p>
 
@@ -17,12 +38,14 @@ Run **Home Assistant**? WinterDash can appear there too — completely optional,
 
 Mostly you *don't* have to think about volts — the **status word** does the work:
 
-- **Charging** — the charger is doing its job. (Its exact phase — Bulk, Absorption, or Float — shows in the
-  charger's history, not as the big status word.) Nothing to do.
-- **Charged** — topped up and kept there. The happy resting state for a stored vehicle.
-- **Idle** — on, but not actively pushing charge right now. Normal between top-ups.
+| Status word | What it means |
+|---|---|
+| **Charging** | The charger is doing its job. *(Its exact phase — Bulk, Absorption, or Float — shows on a second line right under the status word, along with how long it's been in it.)* |
+| **Charged** | Topped up and kept there — the happy resting state for a stored vehicle. |
+| **Idle** | On, but not actively pushing charge right now. Normal between top-ups. |
+| **Recond** | Occasionally the charger runs a **reconditioning** cycle at a higher voltage to refresh the battery. Normal on some batteries — it passes on its own. |
 
-So the numbers don't worry you:
+None of these need anything from you. And the numbers don't worry you either:
 
 - **A little low while charging is normal** — voltage rises and settles through the cycle. The dashboard bar shows
   where it sits in the *expected* range.
@@ -43,6 +66,8 @@ So the numbers don't worry you:
 | **NETWORK FAULT** — *"unplug and replug to restart"* | Its network got stuck and it couldn't self-fix. **Not broken** — just a small glitch. | Unplug, wait ~5 s, plug back in. (Safe — keeps your settings.) |
 | A **setup screen** (QR / "join my WiFi") | New or reset — waiting to join your WiFi. | Scan the QR, or join the **WinterDashAP** WiFi network, then follow the prompts. |
 
+> 💡 Some devices (the **[CYD](Board-CYD)**) also have a **coloured status light**: 🟢 charged · 🟠 charging · 🔵 idle · 🔴 fault. It only comes on once the screen has dimmed, so a dark light next to a bright screen is normal — not a fault.
+
 ## If your device has **no screen** (just a small status light)
 
 The light is your only signal, so it uses a few easy-to-tell-apart patterns:
@@ -60,10 +85,10 @@ The light is your only signal, so it uses a few easy-to-tell-apart patterns:
 
 ## In short: it looks after itself
 
-Once in a while the device restarts itself to clear a small network glitch — back in ~10–15 seconds, you do nothing. If
-it can't fix itself after a few tries it stops (so it won't loop forever) and asks you: **NETWORK FAULT** on the
-screen, or **SOS** on the light. The fix is always the same — **unplug, wait a few seconds, plug back in.** If that
-doesn't help, leave it unplugged for a minute and check your home WiFi.
+Now and then it **restarts itself** to clear a network glitch — back in ~10–15 seconds, nothing for you to do. Only
+if it can't self-fix after a few tries does it stop (so it won't loop forever) and ask you — **NETWORK FAULT** on the
+screen or **SOS** on the light (both in the tables above). The fix is always **unplug, wait a few seconds, plug back
+in**; if that doesn't help, leave it off a minute and check your home WiFi.
 
 ## What it can — and can't — show
 
@@ -98,3 +123,7 @@ On the same WiFi, open these in a browser using your device's own name (yours ha
 | `uptime` *(on the live page)* | Seconds since it last started | keeps counting up |
 
 </details>
+
+---
+
+Next: **[The web dashboard](The-web-dashboard)** — the full view · **[Troubleshooting](Troubleshooting)** — if something looks off.

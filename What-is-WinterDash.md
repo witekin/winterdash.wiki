@@ -10,6 +10,15 @@
 
 ---
 
+<details><summary>📖 On this page</summary>
+
+- [What it does](#what-it-does)
+- [What it is not](#what-it-is-not)
+- [Is it for me?](#is-it-for-me)
+- [About](#about)
+
+</details>
+
 It shows you the voltage, and whether it's charging, charged, or idle — without opening an app or standing over
 the charger.
 
@@ -26,7 +35,16 @@ easy way to know all is well.
 > 🧪 **Try it without a charger — just flash it and play.** Demo mode runs a realistic, simulated charge cycle, so
 > you can [flash a board](Install-and-update#flash-the-board) and see the whole thing working with no charger at all.
 
+| At a glance | |
+|---|---|
+| **Reads** | Victron Blue Smart IP65 chargers (Bluetooth "Instant Readout") |
+| **Shows on** | a little screen · a status light · a web page · Home Assistant |
+| **For** | car / motorcycle / boat batteries on winter storage |
+| **Cost** | **the software is free &amp; open-source** — you only bring your own ESP32 board (≈ €5–25) |
+
 ## What it does
+
+<p align="center"><img src="images/how-it-works.png" alt="How WinterDash works: it reads the charger over Bluetooth and shows it on a little screen, your phone, and Home Assistant" width="520"></p>
 
 - Reads your Victron Blue Smart charger over **Bluetooth** (its own "Instant Readout" broadcast) — no wires to the
   charger.
@@ -44,16 +62,8 @@ easy way to know all is well.
 ## Is it for me?
 
 - **Just want to use one someone set up for you?** → [Reading your WinterDash](Reading-your-WinterDash).
-- **Want to build or flash your own?** → [Supported chargers & boards](Supported-chargers-and-boards).
-
-## Want another board or charger supported?
-
-WinterDash is tested only on the hardware the author owns. Want a different ESP32 board or Victron charger added?
-
-- 🔧 **Lend or send the hardware** — the one thing that lets a port be built *and* tested on the real device.
-  (Free hobby project — donated hardware directly funds the work.)
-- 💬 **Say hi first on [GitHub](https://github.com/witekin/winterdash/discussions)** — a discussion or issue, *before* sending anything.
-  Via GitHub, not email.
+- **Want to build or flash your own?** → [Boards](Boards) (and [Chargers](Chargers)).
+- **Board or charger not on the list?** → [Request a board or charger](Request-a-board-or-charger).
 
 ## About
 

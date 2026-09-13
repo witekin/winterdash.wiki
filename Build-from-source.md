@@ -1,7 +1,28 @@
-# Build from source
+<p align="center"><b>Build the firmware yourself — to change something, add a board, or see how it works.</b></p>
 
-Most people don't need this — the **[installer](Install-and-update)** flashes a ready-made build in your browser.
-This page is for building the firmware yourself: to change something, add a board, or just to see how it works.
+<p align="center">
+  <img src="https://img.shields.io/badge/ESPHome-2f855a?style=flat" alt="ESPHome">
+  <img src="https://img.shields.io/badge/Python%203.11%2B-0b3d59?style=flat" alt="Python 3.11+">
+  <img src="https://img.shields.io/badge/GPL--3.0-0b3d59?style=flat" alt="GPL-3.0">
+</p>
+
+---
+
+> 🛠️ **A maker page — building from source.** Just want a working device? You don't need this → the
+> **[browser installer](Install-and-update)** flashes a ready-made build.
+
+<details><summary>📖 On this page</summary>
+
+- [What you need](#what-you-need)
+- [Set up the pinned toolchain](#1-set-up-the-pinned-toolchain)
+- [Your secrets file](#2-your-secrets-file)
+- [Pick your board](#3-pick-your-board)
+- [Build and flash](#4-build-and-flash-first-time-over-usb)
+- [Updates later](#5-updates-later-no-cable)
+- [Editing the web pages](#editing-the-web-pages)
+- [Contributing changes](#contributing-changes)
+
+</details>
 
 WinterDash is an **[ESPHome](https://esphome.io)** project. You compile a *master* YAML for your board; it pulls in
 a set of shared packages and bakes the web pages into the firmware.
@@ -54,10 +75,11 @@ Each board has its own master YAML:
 | LilyGO TTGO T-Display, 16 MB | `esphome/esp32-tdisplay-16mb.yaml` |
 | LilyGO TTGO T-Display, 4 MB | `esphome/esp32-tdisplay-4mb.yaml` |
 | Screenless ESP32 (WROOM-32) | `esphome/esp32-wroom32.yaml` |
+| LilyGO CYD (ESP32-2432S028R) | `esphome/esp32-cyd.yaml` |
 
 A master is thin — it composes shared packages under `esphome/packages/` (`core`, a `board_*`, and for the display
-boards a `display_*` + `input_*`; the screenless board adds an `led_*`). That split is what lets one codebase serve
-several boards.
+boards a `display_*` + `input_*`). Some boards add an `led_*` for a status light — the screenless board a mono LED,
+the CYD an RGB one (its input is touch). That split is what lets one codebase serve several boards.
 
 ## 4. Build and flash (first time, over USB)
 
@@ -90,8 +112,8 @@ The dashboard and setup pages live in `web/` (`dashboard.html`, `image-tool.html
 .venv/Scripts/python esphome/tools/gen_captive_index.py   # onboarding.html
 ```
 
-The generators under `esphome/tools/` (and the banner baker `gen_web_banners.py`) all ship with the source, so every
-baked blob can be rebuilt from its plain-text source — the build is fully reproducible.
+The generators under `esphome/tools/` (and the board-asset baker `gen_board_assets.py`) all ship with the source, so
+every baked blob can be rebuilt from its plain-text source — the build is fully reproducible.
 
 ## Contributing changes
 

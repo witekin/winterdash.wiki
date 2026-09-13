@@ -19,6 +19,12 @@
   <img src="https://img.shields.io/badge/Home%20Assistant-0b3d59?style=flat" alt="Home Assistant">
 </p>
 
+<p align="center"><b>The software is free and open-source</b> — you only bring your own ESP32 board (from ≈ €5).</p>
+
+<p align="center">
+  <a href="https://www.youtube.com/@WinterDashESP"><img src="https://img.shields.io/badge/YouTube-Watch%20on%20YouTube-FF0000?style=flat&logo=youtube&logoColor=white" alt="WinterDash on YouTube"></a>
+</p>
+
 ---
 
 <table align="center">
@@ -33,8 +39,12 @@
 <ul>
 <li><a href="Reading-your-WinterDash"><b>Reading your WinterDash</b></a></li>
 <li><a href="The-web-dashboard"><b>The web dashboard</b></a></li>
-<li><a href="Connecting-your-charger"><b>Connecting your charger</b></a></li>
-<li><a href="Install-and-update"><b>Install &amp; update</b></a></li>
+<li><a href="Custom-banners"><b>Custom banners</b></a></li>
+<li><a href="Install-and-update#first-time-setup"><b>Set up a device you were given</b></a></li>
+<li><a href="Charger-hookup"><b>Wiring the charger</b></a></li>
+<li><a href="Connecting-your-charger"><b>Pairing over Bluetooth</b></a></li>
+<li><a href="Home-Assistant"><b>Home Assistant</b></a> <sub>(optional)</sub></li>
+<li><a href="Troubleshooting"><b>Troubleshooting</b></a></li>
 </ul>
 
 </td>
@@ -42,8 +52,10 @@
 
 <p>Comfortable with a board and a USB cable?<br><b>No building required</b> — flash a ready-made build.</p>
 <ul>
-<li><a href="Supported-chargers-and-boards"><b>Supported chargers &amp; boards</b></a></li>
+<li><a href="Chargers"><b>Which chargers work</b></a></li>
+<li><a href="Boards"><b>Boards</b></a></li>
 <li><a href="Install-and-update"><b>Install &amp; update</b></a></li>
+<li><a href="Build-from-source"><b>Build from source</b></a></li>
 </ul>
 
 </td>
@@ -63,4 +75,4 @@
 
 | 👀 Glance and go | 🧪 Try it with no charger | 🎨 Make it yours |
 |:---|:---|:---|
-| Voltage and charge stage in plain words — charging, charged, or idle. No app to dig through. | Demo mode plays a realistic charge cycle, so you see it all working before you pair anything. | Put your own car, motorcycle, or boat on the screen with the built-in **[image converter](The-web-dashboard#make-your-own-banner-image)**. |
+| Voltage and charge stage in plain words — charging, charged, or idle. No app to dig through. | Demo mode plays a realistic charge cycle, so you see it all working before you pair anything. | Put your own car, motorcycle, or boat on the screen with the built-in **[image converter](Custom-banners)**. |

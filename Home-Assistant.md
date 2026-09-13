@@ -10,41 +10,50 @@
 
 ---
 
+<details><summary>📖 On this page</summary>
+
+- [What you get](#what-you-get)
+- [Your charger's Bluetooth key stays private](#your-chargers-bluetooth-key-stays-private)
+- [Setting it up](#setting-it-up)
+
+</details>
+
 WinterDash works fully on its own — this page is only for people who already run Home Assistant and want
 WinterDash to show up there too. If that's not you, skip it.
 
 ## What you get
 
-If you do run Home Assistant, WinterDash appears as a normal device — about **two dozen entities** (most hidden by
-default), over a direct, **local** connection on your own network, no cloud.
+If you do run Home Assistant, WinterDash appears as a normal device — about **twenty entities** (roughly half hidden
+by default), over a direct, **local** connection on your own network, no cloud.
 
 **Shown by default**
 
 | Entity | Type | Access |
 |---|---|---|
-| Battery **voltage**, **current**, **power** | sensors (V / A / W) | read-only |
+| Battery **voltage**, **current** | sensors (V / A) | read-only |
 | Charger **temperature** | sensor (°C) | read-only |
-| **Status** + **status detail** (and the raw **device state** / **charger error**) | text | read-only |
+| **Status** + **status detail** (and the **device state** / **charger error**) | text | read-only |
 | **IP address** | text · diagnostic | read-only |
 | **Demo mode** | binary | read-only |
 | **Device mode** — Auto / Demo / Live | select | you set it |
 | **Restart** the device | button | you press it |
 
-Battery voltage, current, power and temperature show up with the right **units** (volts, amps, watts, °C), so they
+Battery voltage, current and temperature show up with the right **units** (volts, amps, °C), so they
 chart cleanly.
 
 > **Charger temperature** is often blank — many Blue Smart IP65 chargers don't broadcast one. Normal, not a fault;
 > see [Reading your WinterDash](Reading-your-WinterDash).
 
 <details>
-<summary><strong>Hidden by default</strong> — 13 more entities you can switch on if you want them</summary>
+<summary><strong>Hidden by default</strong> — 9 more entities you can switch on if you want them</summary>
 
 WinterDash ships these **disabled** to keep the device list tidy; enable any in Home Assistant (the device page →
 *"+N entities not shown"* → enable). Most people leave them off and use the [web dashboard](The-web-dashboard).
 
 Victron MAC · WiFi signal · temperature unit (°C / °F) · charge profile · timezone · banner image · the actions
-**BLE-scan clear**, **Reset WiFi**, **Factory reset** — and, on a device with a screen, **backlight brightness**,
-**dim level**, **dim-timeout** and **return-timeout**.
+**BLE-scan clear**, **Reset WiFi**, **Factory reset**.
+
+*(Screen brightness and the dim/return timeouts are set on the device or the [web dashboard](The-web-dashboard), not in Home Assistant.)*
 
 </details>
 
@@ -64,5 +73,7 @@ discovers it and adds it over your local network. *(If you later build your own 
 encryption turned on, Home Assistant would then prompt for that key.)*
 
 ---
+
+Next: **[The web dashboard](The-web-dashboard)** · **[Reading your WinterDash](Reading-your-WinterDash)** · **[Troubleshooting](Troubleshooting)**
 
 *Home Assistant is a trademark of the Open Home Foundation; WinterDash is not affiliated with it.*

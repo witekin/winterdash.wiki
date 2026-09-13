@@ -9,6 +9,14 @@
 
 ---
 
+<details><summary>📖 On this page</summary>
+
+- [Where to find the code](#where-to-find-the-code)
+- [Entering it](#entering-it)
+- [How do I know it worked?](#how-do-i-know-it-worked)
+
+</details>
+
 To read your charger, WinterDash needs its **Bluetooth code** — Victron calls this the *encryption key*, part of
 its "Instant Readout" feature.
 
