@@ -75,7 +75,7 @@ Each board has its own master YAML:
 | LilyGO TTGO T-Display, 16 MB | `esphome/esp32-tdisplay-16mb.yaml` |
 | LilyGO TTGO T-Display, 4 MB | `esphome/esp32-tdisplay-4mb.yaml` |
 | Screenless ESP32 (WROOM-32) | `esphome/esp32-wroom32.yaml` |
-| LilyGO CYD (ESP32-2432S028R) | `esphome/esp32-cyd.yaml` |
+| CYD (ESP32-2432S028R) | `esphome/esp32-cyd.yaml` |
 
 A master is thin — it composes shared packages under `esphome/packages/` (`core`, a `board_*`, and for the display
 boards a `display_*` + `input_*`). Some boards add an `led_*` for a status light — the screenless board a mono LED,

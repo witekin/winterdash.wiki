@@ -77,7 +77,7 @@ Driver links are in [Install &amp; update](Install-and-update#flash-the-board).
   &nbsp;&nbsp;
   <img src="images/board-headless.png" alt="A screenless ESP32-WROOM-32 dev board" height="200">
   &nbsp;&nbsp;
-  <img src="images/cyd-photo.png" alt="LilyGO CYD 2.8-inch touch board running WinterDash" height="200">
+  <img src="images/cyd-photo.png" alt="CYD 2.8-inch touch board (ESP32-2432S028R) running WinterDash" height="200">
 </p>
 <p align="center"><sub>Left: the TTGO T-Display. Middle: a screenless ESP32-WROOM-32. Right: the CYD 2.8" touch board.</sub></p>
 <!-- optional: a short YouTube walkthrough link goes here once recorded -->
