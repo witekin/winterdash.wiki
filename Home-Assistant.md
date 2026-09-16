@@ -13,6 +13,7 @@
 <details><summary>📖 On this page</summary>
 
 - [What you get](#what-you-get)
+- [The WinterDash card](#the-winterdash-card)
 - [Your charger's Bluetooth key stays private](#your-chargers-bluetooth-key-stays-private)
 - [Setting it up](#setting-it-up)
 
@@ -56,6 +57,36 @@ Victron MAC · WiFi signal · temperature unit (°C / °F) · charge profile · 
 *(Screen brightness and the dim/return timeouts are set on the device or the [web dashboard](The-web-dashboard), not in Home Assistant.)*
 
 </details>
+
+## The WinterDash card
+
+Want the **same dashboard the device screen shows** — the vehicle image and the live charge status — right
+on a Home Assistant dashboard? A small companion integration adds exactly that: one **card** that mirrors the
+board screen (the vehicle **hero** + status word + voltage + charge phase + a self-drawn range bar), themed to
+match your Home Assistant.
+
+<p align="center"><img src="images/ha-card.png" alt="The WinterDash card on a Home Assistant dashboard — the vehicle hero and live charge status" width="300"></p>
+
+It installs through **HACS** as a custom repository:
+
+<p align="center">
+  <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=witekin&repository=winterdash-ha&category=integration"><img src="https://my.home-assistant.io/badges/hacs_repository.svg" alt="Open your Home Assistant instance and add the WinterDash repository to HACS."></a>
+</p>
+
+1. Click the badge above (or in HACS → **Custom repositories**, add `https://github.com/witekin/winterdash-ha`
+   with category **Integration**), then **Download** it and **restart** Home Assistant.
+2. **Settings → Devices & services → Add integration → "WinterDash"** → pick your board.
+3. Add a card to a dashboard → search **WinterDash** → pick the board.
+
+It shows up as its own integration and device, alongside the ESPHome one:
+
+<p align="center"><img src="images/ha-integration.png" alt="The WinterDash integration in Home Assistant" width="300"></p>
+
+The charger readouts are already the native entities above; the card just adds the one thing the native API
+can't send — the **vehicle hero image** — fetched from the board **on change only**, so it never hammers a
+memory-tight board.
+
+The integration and card are open source too: **[witekin/winterdash-ha](https://github.com/witekin/winterdash-ha)**.
 
 ## Your charger's Bluetooth key stays private
 
